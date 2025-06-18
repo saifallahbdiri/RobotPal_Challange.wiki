@@ -1,4 +1,4 @@
-`<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -180,4 +180,4 @@ body h2 {
         <button class="glow-on-hover" type="submit" onclick="sendmail">Send</button>
     </div>
 </body>
-</html>`
+</html>
